@@ -116,6 +116,7 @@
     gnomeExtensions.blur-my-shell
     gnomeExtensions.dash-to-dock
     gnomeExtensions.weatherglass
+    gnomeExtensions.hibernate-power-menu
   ];
 
   # Some programs need SUID wrappers, can be configured further or are

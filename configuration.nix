@@ -112,6 +112,7 @@
     wget
     nodejs
     oh-my-posh
+    github-cli
     gnomeExtensions.blur-my-shell
     gnomeExtensions.dash-to-dock
     gnomeExtensions.weatherglass

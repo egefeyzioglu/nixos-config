@@ -113,6 +113,7 @@
     nodejs
     oh-my-posh
     github-cli
+    signal-desktop
     gnomeExtensions.blur-my-shell
     gnomeExtensions.dash-to-dock
     gnomeExtensions.weatherglass

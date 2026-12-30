@@ -4,9 +4,10 @@
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
     t3code-nix.url = "github:boltflake/t3code-nix";
+    home-manager.url = "github:nix-community/home-manager";
   };
 
-  outputs = { self, nixpkgs, t3code-nix }: {
+  outputs = inputs@{ self, nixpkgs, t3code-nix, home-manager }: {
     nixosConfigurations.ege-latitude = nixpkgs.lib.nixosSystem {
 	modules = [
 	  ./configuration.nix
@@ -18,6 +19,13 @@
 	      channel = "nightly";
 	    };
 	  }
+          home-manager.nixosModules.home-manager
+          {
+            home-manager.useGlobalPkgs = true;
+            home-manager.useUserPackages = true;
+            home-manager.extraSpecialArgs = { inherit inputs; };
+            home-manager.users.egef = ./home.nix;
+          }
         ];
     };
   };

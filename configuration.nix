@@ -72,6 +72,11 @@
     # jack.enable = true;
   };
 
+  services.locate = {
+    enable = true;
+    package = pkgs.plocate;
+  };
+
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
 
@@ -118,6 +123,7 @@
     gnomeExtensions.dash-to-dock
     gnomeExtensions.weatherglass
     gnomeExtensions.hibernate-power-menu
+    plocate
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
